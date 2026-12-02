@@ -10,7 +10,8 @@ and the Git policy. It applies to people and coding agents alike.
 
 ## Reporting a bug
 
-Open an issue with:
+Use **Report a bug** at the end of the guide (the `?` button): it opens the bug form with your
+browser and operating system filled in. Or open an issue with:
 
 - your **browser and version**, your **operating system**, and — for anything about speech — which
   system voices you have installed;

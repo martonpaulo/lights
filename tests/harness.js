@@ -418,6 +418,7 @@ function makeAudioContextClass(clock, log) {
  * @param {boolean} [options.speech]  expose window.speechSynthesis
  * @param {boolean} [options.audio]   expose window.AudioContext
  * @param {boolean} [options.reducedMotion] what matchMedia reports
+ * @param {string} [options.userAgent] what navigator.userAgent reports
  */
 export function loadField(options = {}) {
   const {
@@ -430,6 +431,7 @@ export function loadField(options = {}) {
     random: randomOverride = null,
     voices = defaultVoices(),
     autoStart = true,
+    userAgent = 'Mozilla/5.0 (Harness) Gecko/20100101 Firefox/141.0',
   } = options;
 
   const clock = new Clock();
@@ -538,6 +540,7 @@ export function loadField(options = {}) {
     cancelAnimationFrame: () => {},
     structuredClone,
     performance: { now: () => clock.now },
+    navigator: { userAgent },
   };
   sandbox.globalThis = sandbox;
   sandbox.self = sandbox;

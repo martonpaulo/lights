@@ -35,10 +35,19 @@ body:
     validations:
       required: true
 
+  # `version` and `system` are the shared field ids of every public repository's bug form
+  # (workbench#2406): the page's Report a bug link fills `system` by this id, so it never changes.
   - type: input
-    id: browser
+    id: version
+    attributes:
+      label: Version
+      description: Lights has no version number; leave this empty.
+
+  - type: input
+    id: system
     attributes:
       label: Browser and operating system
+      description: The Report a bug link in the guide fills this in from your browser.
       placeholder: Firefox 141 on macOS 26
     validations:
       required: true
