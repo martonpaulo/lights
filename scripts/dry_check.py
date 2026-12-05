@@ -461,6 +461,17 @@ NOT_A_BLOCK = re.compile(
     r"(async\s+)?def test\w*\(|(it|test|describe)\s*\(|func Test\w*\(|@Test\b|(@\w+\s+)*func test\w*\(|test_\w+\s*\(\)\s*\{|"
     r"(export\s+)?(const|let|var|readonly|declare\s+-\w+)?\s*[A-Z_][A-Z0-9_]*\s*=|case\b|default:)"
 )
+# A named value of any case: one name bound to one literal, bare or through one call such as
+# `String(localized: "Next Page")` or `t("next")`, so a table of localized words is no block (#2431),
+# also with further labeled literals, such as a translator's `comment: "..."` (#2460).
+# A method on a value (`text.split("\n")`) is logic, so the call is one plain name. Shell is left
+# out: its `name="$value"` lines are steps of a script, not a word table.
+NAMED_VALUE = re.compile(
+    r"^((export|public|private|internal|fileprivate|static|readonly)\s+)*(const|let|var)?\s*[A-Za-z_]\w*"
+    r"(\s*:\s*[\w.?]+)?\s*:?=\s*(?P<call>\w+\(\s*(\w+:\s*)?)?"
+    r"(\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'|-?\d+(?:\.\d+)?)"
+    r"(?(call)(\s*,\s*\w+:\s*(\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'|-?\d+(?:\.\d+)?))*\s*\))\s*[,;]?$"
+)
 KEYWORDS = frozenset(
     "and as assert async await break case catch class const continue def default defer del do done elif "
     "else enum esac export extends false fi finally for from func function go if import in is lambda let local "
@@ -469,10 +480,17 @@ KEYWORDS = frozenset(
 )
 
 
-def normalise(line: str, lang: str) -> str:
+def normalise(line: str, lang: str) -> str | None:
     """The line's shape: no comment, literals blanked, names as `v`, called names and members kept.
-    Empty when it names nothing a copy could share."""
+    Empty when it names nothing a copy could share; None for a named value that would have a shape,
+    which ends a block, so skipping it never joins the lines around it into a new one (#2468)."""
     text = line.strip()
+    if lang != "shell" and NAMED_VALUE.match(text):
+        return None if shape(text, lang) else ""
+    return shape(text, lang)
+
+
+def shape(text: str, lang: str) -> str:
     if not text or NOT_A_BLOCK.match(text):
         return ""
     text = STRING_ANY.sub('""', text)
@@ -496,7 +514,8 @@ def normalise(line: str, lang: str) -> str:
 
 
 def significant(text: str, lang: str):
-    return [(n, norm) for n, raw in enumerate(text.splitlines(), 1) if (norm := normalise(raw, lang))]
+    """(line, shape) of each line with a shape; a line that ends a block keeps None as its shape."""
+    return [(n, norm) for n, raw in enumerate(text.splitlines(), 1) if (norm := normalise(raw, lang)) != ""]
 
 
 def groups(files: dict[str, tuple[str, str]]):
@@ -506,6 +525,8 @@ def groups(files: dict[str, tuple[str, str]]):
     for path, rows in lines.items():
         for i in range(len(rows) - WINDOW + 1):
             key = tuple(norm for _, norm in rows[i:i + WINDOW])
+            if None in key:
+                continue
             # A window that overlaps or touches the last one with the same lines in this file is one
             # region (a table, a run of the same call), not a second copy.
             last = seen.get((key, path))
