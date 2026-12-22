@@ -17,3 +17,7 @@
 # Checking tools installed on demand, never shipped
 node_modules
 package-lock.json
+lan/
+cloud/
+.cache/
+/notes
