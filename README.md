@@ -1,3 +1,5 @@
+<!-- header:start: written by readme_header.py from product.json; never edit by hand -->
+
 <div align="center">
 
 <img src="site/social-card.jpg" width="100%" alt="Lights: a field of glowing lights, each with a temper, a friend and a rival">
@@ -6,11 +8,17 @@
 
 A dark field where forty points of light drift, bond, age and speak, so watching it rewards attention instead of asking for it.
 
-[![Validate](https://github.com/martonpaulo/lights/actions/workflows/validate.yml/badge.svg)](https://github.com/martonpaulo/lights/actions/workflows/validate.yml) [![Browser suite](https://github.com/martonpaulo/lights/actions/workflows/browser.yml/badge.svg)](https://github.com/martonpaulo/lights/actions/workflows/browser.yml)
+<a href="https://lights.martonpaulo.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/header/open-in-your-browser-dark.svg"><img src="docs/readme/header/open-in-your-browser-light.svg" height="66" align="middle" alt="Open in your Browser"></picture></a>
 
-[![Node 24](https://img.shields.io/badge/Node-24-green)](https://nodejs.org) [![Playwright 1.63](https://img.shields.io/badge/Playwright-1.63-blue)](https://playwright.dev)
+<a href="https://github.com/martonpaulo/lights/blob/main/docs/testing.md"><img src="https://img.shields.io/badge/works%20with-Chromium%2C%20Gecko%20and%20WebKit-55657a?style=flat&amp;labelColor=30363d" height="20" alt="works with Chromium, Gecko and WebKit"></a>
+
+<a href="https://github.com/martonpaulo/lights/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/martonpaulo/lights/validate.yml?branch=main&amp;style=flat&amp;labelColor=30363d&amp;label=validate" height="20" alt="validate"></a>
+<a href="https://github.com/martonpaulo/lights/actions/workflows/browser.yml"><img src="https://img.shields.io/github/actions/workflow/status/martonpaulo/lights/browser.yml?branch=main&amp;style=flat&amp;labelColor=30363d&amp;label=browser%20suite" height="20" alt="browser suite"></a>
+<a href="https://github.com/martonpaulo/lights/actions/workflows/deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/martonpaulo/lights/deploy.yml?branch=main&amp;style=flat&amp;labelColor=30363d&amp;label=deploy" height="20" alt="deploy"></a>
 
 </div>
+
+<!-- header:end -->
 
 Each light is a person with a temperament: how steady it is, how much company it wants, how hard it
 feels what happens to it. **They drift together, fall out, grow old and fade in the dark, and speak

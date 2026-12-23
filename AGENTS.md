@@ -7,6 +7,7 @@
 - Slug: `lights`
 - Identifier name: `lights`
 - Icon: `site/favicon.svg`
+- Asset folders: `site`: the social card JPEG is drawn from `design/social-card/social-card.html` and served from here.
 - Benefit-first description: A dark field where forty points of light drift, bond, age and speak, so watching it rewards attention instead of asking for it.
 - Repository: `martonpaulo/lights` (public)
 - Public identifiers: none. The product is a single static page served at its landing page URL; there is no package, module, or bundle identifier.

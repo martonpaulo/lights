@@ -36,5 +36,8 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Check the README header
+        run: python3 scripts/header_check.py
+
       - name: Validate
         run: pnpm validate
