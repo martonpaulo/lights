@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="site/social-card.jpg" width="100%" alt="Lights: a field of glowing lights, each with a temper, a friend and a rival">
+<img src="site/social-card.jpg" width="100%" alt="Lights, with the words A small society of lights in the dark, beside a frame of the piece: white, blue and amber lights glowing in the night">
 
 # Lights
 

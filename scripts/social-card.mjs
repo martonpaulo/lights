@@ -5,7 +5,8 @@
 // The HTML is the source of truth; site/social-card.jpg is written from it at exactly the 1200x630 the
 // meta tags declare and is never edited by hand. JPEG q92 with 4:4:4 chroma keeps the night sky
 // free of the banding an 8-bit PNG palette puts in it. design/social-card/field.jpg is a real frame
-// of the canvas, captured at a 700x630 viewport with the controls hidden.
+// of the canvas, captured at a 480x432 viewport and three pixels per point with the controls hidden,
+// then cropped so that its lights stay visible in a small preview.
 
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync, statSync } from 'node:fs';
