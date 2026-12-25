@@ -21,6 +21,12 @@ browser and operating system filled in. Or open an issue with:
 Rendering, audio and speech differ sharply between Chromium, Gecko and WebKit, so naming the engine
 is usually what makes a report actionable.
 
+## Reporting a security problem
+
+Write to [info+lights@martonpaulo.com](mailto:info+lights@martonpaulo.com) instead of opening a public
+issue. Say what you found, how to reproduce it, and which browser shows it. Lights has no accounts,
+no server and no backend: the page keeps only your three volume levels, in your own browser.
+
 ## Proposing a change
 
 Open an issue before writing code for anything beyond a small fix. Say what you want to change, what

@@ -1,0 +1,5 @@
+Contact: mailto:info+lights@martonpaulo.com
+Expires: 2027-12-24T00:00:00Z
+Policy: https://github.com/martonpaulo/lights/blob/main/CONTRIBUTING.md#reporting-a-security-problem
+Canonical: https://lights.martonpaulo.com/.well-known/security.txt
+Preferred-Languages: en
