@@ -1,5 +1,7 @@
 {
   "id": "lights",
+  "form": "public-site",
+  "paths": ["/", "/404.html", "/robots.txt", "/sitemap.xml", "/.well-known/security.txt"],
   "model": "browser",
   "colors": {
     "action": {"fill": "#ff5a18", "text": "#05080d"},
