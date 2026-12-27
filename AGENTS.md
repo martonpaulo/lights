@@ -10,7 +10,7 @@
 - Asset folders: `site`, `design/social-card/field.jpg`: the social card JPEG is drawn from `design/social-card/social-card.html`, over that frame of the piece, and served from `site`.
 - Benefit-first description: A dark field where forty points of light drift, bond, age and speak, so watching it rewards attention instead of asking for it.
 - Repository: `martonpaulo/lights` (public)
-- Public identifiers: none. The product is a single static page served at its landing page URL; there is no package, module, or bundle identifier.
+- Public identifiers: the address `lights.martonpaulo.com` and the browser storage key `lights:settings`, both frozen rows of `product.json` ([martonpaulo/workbench#3164](https://github.com/martonpaulo/workbench/issues/3164)). There is no package, module, or bundle identifier.
 - Landing page: https://lights.martonpaulo.com/ — GitHub Pages, published from `site/` on `main` by `.github/workflows/deploy.yml`. The landing page is the product; there is no separate marketing site.
 - License: `CC-BY-4.0`
 - Copyright: 2026 Marton Paulo

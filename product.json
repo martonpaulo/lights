@@ -41,5 +41,27 @@
     "contact": "info+lights@martonpaulo.com",
     "changed": "2026-12-27"
   },
-  "report_bug": "https://github.com/martonpaulo/lights/issues/new?template=bug_report.yml&title=Lights%3A%20"
+  "report_bug": "https://github.com/martonpaulo/lights/issues/new?template=bug_report.yml&title=Lights%3A%20",
+  "frozen": [
+    {
+      "what": "a public address",
+      "value": "lights.martonpaulo.com",
+      "files": [
+        "site/CNAME",
+        "site-source/site.json",
+        "product.json"
+      ],
+      "state": "kept",
+      "reason": "visitors' links, bookmarks and search engines hold it, and DNS points it at GitHub Pages"
+    },
+    {
+      "what": "a storage key",
+      "value": "lights:settings",
+      "files": [
+        "site/index.html"
+      ],
+      "state": "kept",
+      "reason": "each visitor's browser keeps the sound levels under it"
+    }
+  ]
 }
