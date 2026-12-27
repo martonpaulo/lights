@@ -1,7 +1,7 @@
 {
   "id": "lights",
   "form": "public-site",
-  "paths": ["/", "/404.html", "/robots.txt", "/sitemap.xml", "/.well-known/security.txt"],
+  "paths": ["/", "/privacy/", "/404.html", "/robots.txt", "/sitemap.xml", "/.well-known/security.txt"],
   "model": "browser",
   "colors": {
     "action": {"fill": "#ff5a18", "text": "#05080d"},
@@ -23,5 +23,23 @@
     {"label": "validate"},
     {"label": "browser suite", "workflow": "browser.yml"},
     {"label": "deploy"}
-  ]
+  ],
+  "privacy": {
+    "summary": "Lights collects nothing and sends nothing. The field runs in your browser, and the only thing it keeps is your three volume levels, on your computer.",
+    "collected": [
+      "Nothing. The page makes no network request of its own beyond its own files: the page, its icons and the music track when you press play. It has no account, no analytics, no cookies and no advertising, and it loads nothing from another server.",
+      "The voices of the lights use your browser's speech, and only voices that run on your computer. A voice that would send the spoken line to a server is never used.",
+      "The Report a bug link in the guide opens a form on GitHub with your browser's user agent filled in: its name, version and operating system. Nothing is sent unless you submit that form yourself."
+    ],
+    "kept": "In your browser's storage for this website, on your computer: the music, voices and sound effect volume levels, so they stay as you set them. When you choose Light or Dark on these pages, your browser keeps that choice for this website too.",
+    "services": [
+      "Nobody. The data is never sold, and never used for advertising or for any other purpose.",
+      "This website is hosted on GitHub Pages, and GitHub may record your IP address for security, as the GitHub privacy statement describes."
+    ],
+    "retention": "The volume levels and the appearance choice stay in your browser until you clear this website's data.",
+    "rights": "Lights holds no data about you, so there is nothing to ask for, correct or delete. Clear this website's data in your browser to remove what it stored. A change to this policy appears on this page with a new date.",
+    "contact": "info+lights@martonpaulo.com",
+    "changed": "2026-12-27"
+  },
+  "report_bug": "https://github.com/martonpaulo/lights/issues/new?template=bug_report.yml&title=Lights%3A%20"
 }

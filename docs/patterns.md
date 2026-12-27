@@ -10,6 +10,10 @@ pattern, the proposed one, and why the existing one does not fit.
 - **One file, three layers.** `site/index.html` holds markup, a single `<style>` block, and a single
   `<script>`. No build step, no modules, no dependencies. A second file needs a reason stronger than
   tidiness. The owner-approved exception is separate dependency-free regression tests.
+- **Template pages come from the kit.** `/privacy/`, `404.html`, `410.html` and the `styles/` and
+  `scripts/` they load are written by Workbench's `site.mjs build --output pages` from `product.json`
+  and `site-source/site.json`, which leaves `index.html` alone ([#31](https://github.com/martonpaulo/lights/issues/31)).
+  Never edit them by hand: change the record and build again, then run the same command with `--check`.
 - **Two loops.** `simulationStep()` on a 16 ms `setInterval` owns world time, physics and state;
   `requestAnimationFrame` owns drawing and owns no simulation. Anything that changes the world goes
   in the first, including the lifetimes of things that only draw. The world nearly pauses while the

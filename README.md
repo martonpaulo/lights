@@ -143,6 +143,7 @@ frame of the piece. The HTML stays the source; `site/social-card.jpg` is written
 
 Everything runs in your browser. Nothing is sent anywhere, there is no analytics, no account and no
 server. The only thing stored is your three volume levels, in `localStorage`.
+The full [privacy policy](https://lights.martonpaulo.com/privacy/) is on the site.
 
 <br />
 

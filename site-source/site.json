@@ -1,0 +1,79 @@
+{
+  "product": {
+    "name": "Lights",
+    "host": "lights.martonpaulo.com",
+    "icon": "/favicon.svg",
+    "category": "VisualArtwork",
+    "operatingSystem": "Any modern browser",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "author": {
+      "name": "Marton Paulo",
+      "url": "https://martonpaulo.com",
+      "id": "https://martonpaulo.com/#person"
+    },
+    "socialCard": {
+      "path": "/social-card.jpg",
+      "alt": "Lights, with the words A small society of lights in the dark, beside a frame of the piece: white, blue and amber lights glowing in the night"
+    }
+  },
+  "theme": {
+    "background": {
+      "light": "#f4f6f9",
+      "dark": "#05080d"
+    },
+    "accent": {
+      "light": {
+        "bg": "#f4f6f9",
+        "surface": "#ffffff",
+        "surface-strong": "#ffffff",
+        "text": "#05080d",
+        "secondary": "#46546a",
+        "line": "rgba(5, 8, 13, 0.12)",
+        "accent": "#a83a08",
+        "accent-hover": "#8a2f05",
+        "button-primary-fg": "#ffffff",
+        "button-primary-bg": "#a83a08",
+        "button-primary-bg-hover": "#8a2f05"
+      },
+      "dark": {
+        "bg": "#05080d",
+        "surface": "#111721",
+        "surface-strong": "#161d29",
+        "text": "#f2f6fb",
+        "secondary": "#c6d3e2",
+        "line": "rgba(255, 255, 255, 0.08)",
+        "accent": "#ff5a18",
+        "accent-hover": "#ffb184",
+        "button-primary-fg": "#05080d",
+        "button-primary-bg": "#ff5a18",
+        "button-primary-bg-hover": "#ffa168"
+      }
+    }
+  },
+  "nav": [
+    {
+      "label": "Open Lights",
+      "href": "/"
+    }
+  ],
+  "footer": {
+    "html": "Made by Marton Paulo \u00b7 CC BY 4.0",
+    "links": [
+      {
+        "label": "Source",
+        "href": "https://github.com/martonpaulo/lights"
+      },
+      {
+        "label": "Report a bug",
+        "href": "https://github.com/martonpaulo/lights/issues/new?template=bug_report.yml&title=Lights%3A%20"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      }
+    ]
+  }
+}
